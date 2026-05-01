@@ -1,50 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Version change: template → 1.0.0
+Modified principles: none (initial draft)
+Added sections: Compliance & Quality Constraints; Development Workflow
+Removed sections: none
+Templates reviewed: .specify/templates/plan-template.md (✅ reviewed), .specify/templates/spec-template.md (✅ reviewed), .specify/templates/tasks-template.md (✅ reviewed)
+Follow-up TODOs: none
+-->
+
+# Tax Calculator India Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### 1. Accurate Indian Tax Compliance
+All calculations MUST align with Indian income tax law, current slabs, deductions, exemptions, and surcharge rules.
+Rationale: The desktop app exists to provide reliable, jurisdictionally correct outcomes for Indian taxpayers.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 2. Transparent Calculation Trust
+The app MUST clearly show inputs, intermediate tax components, and assumptions for every result.
+Rationale: Transparency builds user confidence and enables users to verify values against their own records.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### 3. Privacy-First Data Handling
+User financial data MUST remain local by default, stored securely, and never shared without explicit consent.
+Rationale: Financial privacy is essential for trust and compliance with expectations around personal tax information.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### 4. India-Centric Usability
+The app MUST support Indian income categories, deduction sections, tax slabs, and common filing scenarios with simple, localized workflows.
+Rationale: A desktop tax calculator for India must reflect native user expectations and reduce input friction for Indian filers.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### 5. Stable Desktop Delivery
+The desktop app MUST be maintainable, testable, offline-capable, and update-ready while minimizing external dependencies.
+Rationale: Users need a dependable tool for tax planning and calculation even when internet access is unavailable.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Compliance & Quality Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- The product MUST use an explicit, testable rule engine for Indian tax slab calculations and deduction logic.
+- All tax rule updates MUST include a regression test covering the changed rule and an example case.
+- The application MUST validate inputs and reject impossible values with clear, actionable messages.
+- The desktop release MUST prioritize data integrity, accuracy, and consistent behavior across supported platforms.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- Feature work MUST begin with a spec describing the user scenario, taxable income types, and expected output.
+- Every tax rule or UI flow change MUST be accompanied by unit tests and at least one example-based verification case.
+- Changes to compliance logic MUST be code-reviewed by a second maintainer familiar with Indian tax norms.
+- Major changes to deduction or slab handling MUST include a documented migration note and test coverage for prior behavior.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- This constitution is the authoritative guide for project decisions and tradeoffs.
+- Amendments MUST be proposed in a PR, clearly described, and approved by maintainers before release.
+- Version updates MUST follow semantic versioning: initial release 1.0.0, with MAJOR bumps for breaking compliance or UI contract changes, MINOR for new capabilities, PATCH for clarifications and fixes.
+- Compliance review MUST occur before any production desktop release; reviewers MUST verify accuracy against Indian tax examples.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-05-01 | **Last Amended**: 2026-05-01

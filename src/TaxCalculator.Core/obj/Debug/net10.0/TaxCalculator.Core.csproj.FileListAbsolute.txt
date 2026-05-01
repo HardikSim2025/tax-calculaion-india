@@ -1,0 +1,12 @@
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.csproj.AssemblyReference.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.AssemblyInfoInputs.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.AssemblyInfo.cs
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.csproj.CoreCompileInputs.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\bin\Debug\net10.0\TaxCalculator.Core.deps.json
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\bin\Debug\net10.0\TaxCalculator.Core.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\bin\Debug\net10.0\TaxCalculator.Core.pdb
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\refint\TaxCalculator.Core.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.pdb
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\ref\TaxCalculator.Core.dll

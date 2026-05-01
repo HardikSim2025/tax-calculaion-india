@@ -1,0 +1,17 @@
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Data.deps.json
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Data.runtimeconfig.json
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Data.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Data.pdb
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Core.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\bin\Debug\net10.0\TaxCalculator.Core.pdb
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.csproj.AssemblyReference.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.AssemblyInfoInputs.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.AssemblyInfo.cs
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.csproj.CoreCompileInputs.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalcu.4EF30867.Up2Date
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\refint\TaxCalculator.Data.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.pdb
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\TaxCalculator.Data.genruntimeconfig.cache
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Data\obj\Debug\net10.0\ref\TaxCalculator.Data.dll

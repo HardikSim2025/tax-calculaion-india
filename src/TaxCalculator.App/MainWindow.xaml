@@ -1,0 +1,107 @@
+﻿<Window x:Class="TaxCalculator.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:converters="clr-namespace:TaxCalculator.App.Converters"
+        mc:Ignorable="d"
+        Title="India Tax Calculator" Height="660" Width="980">
+    <Window.Resources>
+        <converters:RegimeToBooleanConverter x:Key="RegimeToBooleanConverter" />
+    </Window.Resources>
+    <Grid Margin="16">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="3*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Indian Tax Calculator" FontSize="24" FontWeight="Bold" Grid.ColumnSpan="2" Margin="0 0 0 16" />
+
+        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="0 0 16 0">
+            <TextBlock Text="Income &amp; Deductions" FontSize="18" FontWeight="SemiBold" Margin="0 0 0 12" />
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="Gross Salary:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding GrossSalary, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter your total annual salary income before deductions." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="Other Income:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding OtherIncome, UpdateSourceTrigger=PropertyChanged}" ToolTip="Include income from interest, rent, freelancing, or other sources." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="Professional Tax:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding ProfessionalTax, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter total professional tax paid for the financial year." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="HRA Exemption:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding HraExemption, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter the exemption amount for House Rent Allowance, if applicable." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="Investment Deductions:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding InvestmentDeductions, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter the total investment deductions such as Section 80C investments." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
+                <TextBlock Text="Standard Deduction:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding StandardDeduction, UpdateSourceTrigger=PropertyChanged}" ToolTip="The standard deduction amount is applied to salary income." />
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 16">
+                <TextBlock Text="Other Deductions:" Width="160" VerticalAlignment="Center" />
+                <TextBox Width="220" Text="{Binding OtherDeductions, UpdateSourceTrigger=PropertyChanged}" ToolTip="Enter any additional deductions eligible under the old regime." />
+            </StackPanel>
+
+            <TextBlock Text="Select Regime" FontWeight="SemiBold" Margin="0 0 0 8" />
+            <StackPanel Orientation="Horizontal" Margin="0 0 0 16">
+                <RadioButton Content="Old Regime" GroupName="RegimeGroup" IsChecked="{Binding SelectedRegime, Mode=TwoWay, Converter={StaticResource RegimeToBooleanConverter}, ConverterParameter=Old}" Margin="0 0 16 0" />
+                <RadioButton Content="New Regime" GroupName="RegimeGroup" IsChecked="{Binding SelectedRegime, Mode=TwoWay, Converter={StaticResource RegimeToBooleanConverter}, ConverterParameter=New}" />
+            </StackPanel>
+
+            <Button Content="Calculate" Width="160" Height="40" Command="{Binding CalculateCommand}" />
+            <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap" Margin="0 12 0 0" Foreground="DarkSlateGray" />
+        </StackPanel>
+
+        <Border Grid.Column="1" Grid.Row="1" Padding="16" Background="#FFF8F8F8" CornerRadius="8">
+            <StackPanel>
+                <TextBlock Text="Comparison Summary" FontSize="18" FontWeight="SemiBold" Margin="0 0 0 12" />
+                <Grid Margin="0 0 0 12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0" Margin="0 0 16 0">
+                        <TextBlock Text="Old Regime" FontWeight="Bold" />
+                        <TextBlock Text="Taxable Income:" />
+                        <TextBlock Text="{Binding Result.OldTaxableIncome, StringFormat=C}" />
+                        <TextBlock Text="Total Payable:" Margin="0 8 0 0" />
+                        <TextBlock Text="{Binding Result.OldRegimeTax, StringFormat=C}" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="1">
+                        <TextBlock Text="New Regime" FontWeight="Bold" />
+                        <TextBlock Text="Taxable Income:" />
+                        <TextBlock Text="{Binding Result.NewTaxableIncome, StringFormat=C}" />
+                        <TextBlock Text="Total Payable:" Margin="0 8 0 0" />
+                        <TextBlock Text="{Binding Result.NewRegimeTax, StringFormat=C}" />
+                    </StackPanel>
+                </Grid>
+                <TextBlock Text="Recommendation" FontSize="16" FontWeight="Bold" Margin="0 0 0 8" />
+                <TextBlock Text="{Binding Result.RecommendedRegime}" FontSize="14" FontWeight="SemiBold" Foreground="DarkBlue" />
+                <TextBlock Text="{Binding Result.SummaryText}" TextWrapping="Wrap" Margin="0 8 0 0" />
+                <TextBlock Text="Tax difference:" Margin="0 16 0 0" />
+                <TextBlock Text="{Binding Result.TaxDifference, StringFormat=C}" FontWeight="SemiBold" />
+                <TextBlock Text="Disclaimer: Estimates are based on current rules and should be verified before filing." TextWrapping="Wrap" Margin="0 16 0 0" Foreground="DarkRed" />
+            </StackPanel>
+        </Border>
+
+        <TextBlock Grid.Row="2" Grid.ColumnSpan="2" Text="Tip: Enter accurate income and deduction details to compare old versus new Indian tax regimes." Margin="0 16 0 0" Foreground="Gray" />
+    </Grid>
+</Window>

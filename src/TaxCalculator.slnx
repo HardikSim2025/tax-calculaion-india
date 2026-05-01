@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TaxCalculator.App/TaxCalculator.App.csproj" />
+  <Project Path="TaxCalculator.Core/TaxCalculator.Core.csproj" />
+  <Project Path="TaxCalculator.Data/TaxCalculator.Data.csproj" />
+  <Project Path="TaxCalculator.Tests/TaxCalculator.Tests.csproj" />
+</Solution>
