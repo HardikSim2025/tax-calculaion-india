@@ -27,7 +27,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
         Result = new TaxResultViewModel();
         SelectedRegime = TaxRegimeType.Old;
         SelectedCurrency = CurrencyType.INR;
-        AvailableCurrencies = new ObservableCollection<CurrencyType> { CurrencyType.INR, CurrencyType.USD, CurrencyType.EUR };
+        AvailableCurrencies = new ObservableCollection<CurrencyType> { CurrencyType.INR, CurrencyType.USD, CurrencyType.EUR, CurrencyType.AED };
 
         Task.Run(LoadLastScenarioAsync);
     }
