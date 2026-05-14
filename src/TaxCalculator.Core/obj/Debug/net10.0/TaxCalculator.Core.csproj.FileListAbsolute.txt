@@ -10,3 +10,4 @@ C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10
 C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\refint\TaxCalculator.Core.dll
 C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.pdb
 C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\ref\TaxCalculator.Core.dll
+C:\GitRepo\Spece-Kit\tax-calculaion-india\src\TaxCalculator.Core\obj\Debug\net10.0\TaxCalculator.Core.sourcelink.json

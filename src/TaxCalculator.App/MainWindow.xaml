@@ -16,13 +16,19 @@
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <TextBlock Text="Indian Tax Calculator" FontSize="24" FontWeight="Bold" Grid.ColumnSpan="2" Margin="0 0 0 16" />
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0 0 0 12" VerticalAlignment="Center">
+            <TextBlock Text="Currency:" VerticalAlignment="Center" FontWeight="SemiBold" Margin="0 0 12 0" />
+            <ComboBox ItemsSource="{Binding AvailableCurrencies}" SelectedItem="{Binding SelectedCurrency}" Width="120" />
+        </StackPanel>
 
-        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="0 0 16 0">
+        <TextBlock Text="Indian Tax Calculator" FontSize="24" FontWeight="Bold" Grid.Row="1" Grid.ColumnSpan="2" Margin="0 0 0 16" />
+
+        <StackPanel Grid.Row="2" Orientation="Vertical" Margin="0 0 16 0">
             <TextBlock Text="Income &amp; Deductions" FontSize="18" FontWeight="SemiBold" Margin="0 0 0 12" />
 
             <StackPanel Orientation="Horizontal" Margin="0 0 0 8">
@@ -70,7 +76,7 @@
             <TextBlock Text="{Binding StatusMessage}" TextWrapping="Wrap" Margin="0 12 0 0" Foreground="DarkSlateGray" />
         </StackPanel>
 
-        <Border Grid.Column="1" Grid.Row="1" Padding="16" Background="#FFF8F8F8" CornerRadius="8">
+        <Border Grid.Column="1" Grid.Row="2" Padding="16" Background="#FFF8F8F8" CornerRadius="8">
             <StackPanel>
                 <TextBlock Text="Comparison Summary" FontSize="18" FontWeight="SemiBold" Margin="0 0 0 12" />
                 <Grid Margin="0 0 0 12">
@@ -102,6 +108,6 @@
             </StackPanel>
         </Border>
 
-        <TextBlock Grid.Row="2" Grid.ColumnSpan="2" Text="Tip: Enter accurate income and deduction details to compare old versus new Indian tax regimes." Margin="0 16 0 0" Foreground="Gray" />
+        <TextBlock Grid.Row="3" Grid.ColumnSpan="2" Text="Tip: Enter accurate income and deduction details to compare old versus new Indian tax regimes." Margin="0 16 0 0" Foreground="Gray" />
     </Grid>
 </Window>

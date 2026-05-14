@@ -8,6 +8,7 @@ using TaxCalculator.Core.Models;
 using TaxCalculator.Core.Services;
 using TaxCalculator.Core.Validation;
 using FluentValidation.Results;
+using System.Collections.ObjectModel;
 
 namespace TaxCalculator.App.ViewModels;
 
@@ -25,6 +26,8 @@ public sealed class MainViewModel : INotifyPropertyChanged
         CalculateCommand = new DelegateCommand(OnCalculate);
         Result = new TaxResultViewModel();
         SelectedRegime = TaxRegimeType.Old;
+        SelectedCurrency = CurrencyType.INR;
+        AvailableCurrencies = new ObservableCollection<CurrencyType> { CurrencyType.INR, CurrencyType.USD, CurrencyType.EUR };
 
         Task.Run(LoadLastScenarioAsync);
     }
@@ -33,6 +36,7 @@ public sealed class MainViewModel : INotifyPropertyChanged
 
     public DelegateCommand CalculateCommand { get; }
     public TaxResultViewModel Result { get; }
+    public ObservableCollection<CurrencyType> AvailableCurrencies { get; }
     public string StatusMessage { get; private set; } = "Enter your details and click Calculate.";
     public bool HasValidationError { get; private set; }
 
@@ -58,6 +62,23 @@ public sealed class MainViewModel : INotifyPropertyChanged
             _selectedRegime = value;
             OnPropertyChanged();
         }
+    }
+
+    private CurrencyType _selectedCurrency;
+    public CurrencyType SelectedCurrency
+    {
+        get => _selectedCurrency;
+        set
+        {
+            if (_selectedCurrency == value)
+            {
+                return;
+            }
+
+            _selectedCurrency = value;
+            OnPropertyChanged();
+        }
+    }
     }
 
     private async Task LoadLastScenarioAsync()
